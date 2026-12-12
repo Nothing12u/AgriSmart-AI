@@ -153,6 +153,12 @@ def _tf():
         import tensorflow as tf
         return tf
     except ImportError as exc:
+        text = str(exc)
+        if "DLL load failed" in text or "Application Control" in text:
+            raise DependencyMissingError(
+                "TensorFlow is installed but Windows blocked its files (Application Control / Smart App Control "
+                "policy). Run the app in GitHub Codespaces, WSL or Colab, or ask your administrator to allow it. "
+                "Plant disease detection is optional; other modules work without it.") from exc
         raise DependencyMissingError("TensorFlow is not installed. Install with: pip install -r requirements-dl.txt "
                                      "(plant disease detection is optional; other modules work without it).") from exc
 

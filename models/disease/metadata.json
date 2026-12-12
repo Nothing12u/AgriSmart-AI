@@ -1,0 +1,12 @@
+{
+  "image_size": 96,
+  "backbone": "small_cnn",
+  "imagenet_pretrained": false,
+  "created_utc": "2026-12-12T04:50:58+00:00",
+  "test_metrics": {
+    "accuracy": 0.7677935943060499,
+    "macro_f1": 0.7650895585065204,
+    "weighted_f1": 0.7696027306463102,
+    "top3_accuracy": 0.9314946619217082
+  }
+}
