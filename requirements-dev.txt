@@ -1,0 +1,2 @@
+-r requirements-dl.txt
+pytest>=8

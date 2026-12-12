@@ -1,0 +1,26 @@
+{
+  "dataset_seasons_and_labels.md": {
+    "title": "District crop dataset: seasons, labels and columns (project summary of the dataset data card)",
+    "publisher": "AgriSmart AI project (summary of priyanshupriyank04/india-district-crop-dataset DATA_CARD.md)",
+    "url": "https://github.com/priyanshupriyank04/india-district-crop-dataset",
+    "license": "Dataset: CC BY 4.0 (see its LICENSE). Summary text authored for this project."
+  },
+  "model_interpretation_and_limits.md": {
+    "title": "How to read AgriSmart AI crop predictions",
+    "publisher": "AgriSmart AI project (authored)",
+    "url": null,
+    "license": "Project documentation"
+  },
+  "soil_data_limitations.md": {
+    "title": "Soil data limitations",
+    "publisher": "AgriSmart AI project (authored from the dataset data card and data dictionary)",
+    "url": "https://github.com/priyanshupriyank04/india-district-crop-dataset",
+    "license": "Project documentation"
+  },
+  "soil_test_rating_chart.md": {
+    "title": "Soil test rating limits used by the fertilizer advisor",
+    "publisher": "Limits cited from Tamil Nadu Agricultural University Agritech Portal; summary authored for this project",
+    "url": "https://agritech.tnau.ac.in/agriculture/agri_soil_rating.html",
+    "license": "Facts cited with attribution; consult the source for terms"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "validation": {
+    "ok": true,
+    "warnings": [],
+    "stats": {
+      "rows": 34903,
+      "columns": 48,
+      "districts": 652,
+      "states": 34,
+      "seasons": 6,
+      "classes": 63,
+      "years": [
+        1997,
+        2015
+      ],
+      "duplicates_full": 0,
+      "duplicates_key": 0
+    }
+  },
+  "quality": {
+    "shape": [
+      34903,
+      48
+    ],
+    "missing": {
+      "soil_filled_from_nearest": 34902,
+      "dominant_yield": 45,
+      "crops_share_ge_10pct": 1
+    },
+    "duplicates": 0,
+    "dtypes": {
+      "float64": 38,
+      "str": 8,
+      "int64": 2
+    },
+    "n_classes": 63,
+    "majority_class": "Rice",
+    "majority_share": 0.3033263616308054,
+    "imbalance_ratio_max_min": 10587.0,
+    "classes_below_30_rows": 25,
+    "classes_below_100_rows": 31
+  },
+  "class_filter": {
+    "min_rows": 100,
+    "classes_kept": 32,
+    "classes_dropped": 31,
+    "rows_dropped": 633,
+    "rows_dropped_pct": 1.8135976850127495,
+    "dropped_classes": {
+      "Turmeric": 93,
+      "Sweet potato": 82,
+      "Mango": 66,
+      "Castor seed": 54,
+      "Linseed": 54,
+      "Niger seed": 45,
+      "Barley": 29,
+      "Orange": 26,
+      "Cowpea(Lobia)": 20,
+      "Cardamom": 20,
+      "Pineapple": 19,
+      "Masoor": 15,
+      "Moth": 14,
+      "Papaya": 14,
+      "Sannhamp": 13,
+      "Mesta": 12,
+      "Tomato": 11,
+      "Ginger": 10,
+      "Samai": 10,
+      "Arcanut (Processed)": 6,
+      "Rajmash Kholar": 3,
+      "Brinjal": 3,
+      "Jack Fruit": 3,
+      "Cashewnut Processed": 2,
+      "Cashewnut Raw": 2,
+      "Turnip": 2,
+      "Cabbage": 1,
+      "Jute & mesta": 1,
+      "Safflower": 1,
+      "Carrot": 1,
+      "Cond-spcs other": 1
+    }
+  }
+}

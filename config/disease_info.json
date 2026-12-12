@@ -1,0 +1,150 @@
+{
+  "_note": "General educational information compiled for this project from standard plant-pathology knowledge. It is not a diagnosis, contains no pesticide doses, and must be verified by an agricultural expert / local extension service.",
+  "healthy": {
+    "name": "Healthy leaf",
+    "explanation": "The model found no visual pattern associated with the diseases it was trained on.",
+    "symptoms": ["Even green colour", "No spots, lesions, mould or webbing"],
+    "prevention": ["Keep scouting fields regularly", "Use certified, disease-free planting material", "Maintain balanced nutrition and good drainage"],
+    "next_steps": ["No action needed from this image alone; a healthy-looking leaf does not rule out root, stem or early-stage problems."]
+  },
+  "apple_scab": {
+    "name": "Apple scab (fungal, Venturia inaequalis)",
+    "explanation": "A fungal disease favoured by cool, wet spring weather.",
+    "symptoms": ["Olive-green to brown velvety spots on leaves", "Scabby, cracked lesions on fruit", "Leaf curling and early leaf drop in severe cases"],
+    "prevention": ["Remove and destroy fallen leaves", "Prune for air circulation", "Choose scab-resistant varieties", "Follow your local fungicide spray schedule"],
+    "next_steps": ["Compare with the symptoms above on several leaves", "Ask your horticulture officer to confirm and advise a spray programme"]
+  },
+  "black_rot": {
+    "name": "Black rot (fungal)",
+    "explanation": "Fungal disease affecting apple and grape; thrives in warm, humid weather.",
+    "symptoms": ["Brown to purple-edged circular leaf spots", "Tiny black dots (fruiting bodies) inside lesions", "Shrivelled, blackened fruit/berries (mummies)"],
+    "prevention": ["Remove mummified fruit and infected pruned wood", "Improve canopy airflow", "Protective fungicide programme as advised locally"],
+    "next_steps": ["Remove severely infected material from the field", "Confirm with a local expert before treating"]
+  },
+  "cedar_apple_rust": {
+    "name": "Cedar apple rust (fungal)",
+    "explanation": "Rust fungus that needs both apple and juniper/cedar hosts to complete its life cycle.",
+    "symptoms": ["Bright yellow-orange spots on the upper leaf surface", "Small tube-like structures on the underside later in the season"],
+    "prevention": ["Remove nearby juniper/cedar hosts where practical", "Plant resistant apple varieties", "Preventive fungicide timing per local advice"],
+    "next_steps": ["Check for nearby alternate hosts", "Consult a local extension office"]
+  },
+  "powdery_mildew": {
+    "name": "Powdery mildew (fungal)",
+    "explanation": "Fungal disease that grows on leaf surfaces, often in warm days with humid nights.",
+    "symptoms": ["White to grey powdery coating on leaves", "Leaf curling, yellowing and distortion"],
+    "prevention": ["Ensure good airflow and sunlight", "Avoid excess nitrogen", "Use resistant varieties", "Apply protectants as locally recommended"],
+    "next_steps": ["Scout neighbouring plants", "Ask an expert about suitable products and timing"]
+  },
+  "gray_leaf_spot": {
+    "name": "Gray leaf spot / Cercospora leaf spot (fungal)",
+    "explanation": "Fungal disease of maize favoured by warm, humid conditions and residue-heavy fields.",
+    "symptoms": ["Narrow rectangular tan-to-grey lesions running parallel to leaf veins"],
+    "prevention": ["Crop rotation", "Residue management/tillage", "Resistant hybrids", "Avoid prolonged leaf wetness where possible"],
+    "next_steps": ["Check how far lesions have moved up the plant", "Consult local agronomists about the need to treat"]
+  },
+  "common_rust": {
+    "name": "Common rust of maize (fungal, Puccinia sorghi)",
+    "explanation": "A rust fungus spread by wind-borne spores in cool, humid weather.",
+    "symptoms": ["Small, raised, reddish-brown pustules on both leaf surfaces", "Pustules turning dark as the season progresses"],
+    "prevention": ["Resistant hybrids", "Timely planting", "Monitoring and protectant fungicide where advised"],
+    "next_steps": ["Estimate how many leaves are affected", "Confirm severity with local experts before treating"]
+  },
+  "northern_leaf_blight": {
+    "name": "Northern leaf blight (fungal, Exserohilum turcicum)",
+    "explanation": "Fungal leaf disease of maize favoured by moderate temperatures and long leaf-wet periods.",
+    "symptoms": ["Long cigar-shaped grey-green to tan lesions", "Lesions merging and blighting large leaf areas"],
+    "prevention": ["Resistant hybrids", "Crop rotation and residue management", "Fungicide only on local advice"],
+    "next_steps": ["Check the upper leaves, which matter most for yield", "Consult a local expert"]
+  },
+  "esca": {
+    "name": "Esca / black measles (fungal trunk disease of grape)",
+    "explanation": "A complex trunk disease; leaf symptoms are the visible part of an internal wood infection.",
+    "symptoms": ["'Tiger-stripe' yellow/brown leaf pattern between veins", "Dark spots on berries", "Shoot dieback"],
+    "prevention": ["Protect pruning wounds", "Remove and destroy dead wood", "Use clean planting stock"],
+    "next_steps": ["Mark affected vines", "Seek a viticulture specialist's advice; there is no simple cure"]
+  },
+  "leaf_blight": {
+    "name": "Grape leaf blight / Isariopsis leaf spot (fungal)",
+    "explanation": "Fungal leaf spot appearing late in the season, particularly in humid conditions.",
+    "symptoms": ["Irregular dark brown spots on leaves", "Premature leaf yellowing and drop"],
+    "prevention": ["Canopy management for airflow", "Remove infected leaves", "Follow local spray advisories"],
+    "next_steps": ["Check how many leaves are affected", "Consult a local viticulture expert"]
+  },
+  "haunglongbing": {
+    "name": "Citrus greening / Huanglongbing (bacterial, insect-vectored)",
+    "explanation": "A serious bacterial disease spread by citrus psyllids; infected trees decline and cannot be cured.",
+    "symptoms": ["Blotchy yellow mottling on leaves", "Small, lopsided, bitter fruit", "Twig dieback"],
+    "prevention": ["Use certified disease-free nursery trees", "Control psyllid vectors", "Remove confirmed infected trees as officially advised"],
+    "next_steps": ["Do not rely on this image: this disease needs laboratory confirmation", "Report suspected cases to your local horticulture/plant-protection authority"]
+  },
+  "bacterial_spot": {
+    "name": "Bacterial spot (Xanthomonas)",
+    "explanation": "Bacterial disease spread by splashing water, favoured by warm, wet weather.",
+    "symptoms": ["Small, water-soaked to dark brown spots, sometimes with a yellow halo", "Spots may drop out leaving shot-holes", "Fruit lesions in severe cases"],
+    "prevention": ["Certified seed/planting material", "Avoid overhead irrigation and working in wet fields", "Crop rotation", "Copper-based or other products only as locally approved"],
+    "next_steps": ["Remove badly affected plants", "Consult an extension officer about approved treatments"]
+  },
+  "early_blight": {
+    "name": "Early blight (fungal, Alternaria)",
+    "explanation": "Fungal disease of potato and tomato, usually starting on older leaves, aggravated by plant stress.",
+    "symptoms": ["Brown spots with concentric rings ('target' pattern)", "Yellowing around spots", "Older leaves affected first"],
+    "prevention": ["Crop rotation", "Balanced fertility and adequate irrigation to avoid stress", "Remove infected debris", "Protectant fungicides per local advice"],
+    "next_steps": ["Check whether lesions are spreading to new growth", "Consult local experts on treatment timing"]
+  },
+  "late_blight": {
+    "name": "Late blight (Phytophthora infestans)",
+    "explanation": "A fast-spreading water-mould disease of potato and tomato in cool, wet weather; can destroy a crop within days.",
+    "symptoms": ["Large, dark, water-soaked blotches on leaves", "White fuzzy growth on the underside in humid conditions", "Rotting stems, fruit and tubers"],
+    "prevention": ["Certified seed tubers", "Destroy cull piles and volunteer plants", "Resistant varieties", "Preventive fungicide programme during favourable weather, per local advisories"],
+    "next_steps": ["Act quickly: this disease spreads rapidly", "Contact your local plant-protection or extension service the same day"]
+  },
+  "leaf_scorch": {
+    "name": "Strawberry leaf scorch (fungal)",
+    "explanation": "Fungal disease promoted by prolonged leaf wetness.",
+    "symptoms": ["Numerous small purple spots that enlarge and merge", "Scorched, brown appearance of leaf edges"],
+    "prevention": ["Remove old infected leaves after harvest", "Avoid overhead irrigation", "Use resistant varieties and adequate spacing"],
+    "next_steps": ["Remove heavily infected leaves", "Check with a local horticulture expert"]
+  },
+  "leaf_mold": {
+    "name": "Tomato leaf mould (fungal, Passalora fulva)",
+    "explanation": "Fungal disease favoured by high humidity, common in poorly ventilated protected cultivation.",
+    "symptoms": ["Pale yellow patches on the upper leaf surface", "Olive-green to brown velvety mould on the underside"],
+    "prevention": ["Reduce humidity and improve ventilation", "Avoid wetting foliage", "Resistant varieties"],
+    "next_steps": ["Check the underside of several leaves", "Seek local advice on management"]
+  },
+  "septoria": {
+    "name": "Septoria leaf spot (fungal)",
+    "explanation": "Fungal disease spread by splashing water, usually starting on lower leaves.",
+    "symptoms": ["Many small circular spots with dark borders and grey-white centres", "Yellowing and drop of lower leaves"],
+    "prevention": ["Rotate crops", "Mulch to reduce soil splash", "Remove infected lower leaves", "Avoid overhead irrigation"],
+    "next_steps": ["Remove affected lower leaves", "Ask local experts about treatment if spreading"]
+  },
+  "spider_mites": {
+    "name": "Spider mite damage (pest, two-spotted spider mite)",
+    "explanation": "Tiny sap-feeding mites that multiply quickly in hot, dry conditions; this is a pest rather than a pathogen.",
+    "symptoms": ["Fine yellow stippling on leaves", "Bronzing and drying of leaves", "Fine webbing, especially on leaf undersides"],
+    "prevention": ["Avoid water stress and excessive dust", "Conserve natural enemies", "Monitor undersides of leaves regularly"],
+    "next_steps": ["Inspect the leaf underside with a hand lens", "Ask local experts about suitable miticides or biological control"]
+  },
+  "target_spot": {
+    "name": "Target spot (fungal, Corynespora cassiicola)",
+    "explanation": "Fungal disease favoured by warm, humid conditions and dense canopies.",
+    "symptoms": ["Brown lesions with concentric rings and a lighter centre", "Lesions can also appear on stems and fruit"],
+    "prevention": ["Improve airflow and staking/pruning", "Crop rotation", "Remove crop debris", "Protectant sprays per local guidance"],
+    "next_steps": ["Compare with early blight, which looks similar; ask an expert to differentiate"]
+  },
+  "yellow_leaf_curl": {
+    "name": "Tomato yellow leaf curl virus (whitefly-transmitted)",
+    "explanation": "A viral disease spread by whiteflies; infected plants cannot be cured.",
+    "symptoms": ["Upward curling and crumpling of leaves", "Yellowing of leaf margins", "Stunted plants and poor fruit set"],
+    "prevention": ["Control whiteflies (nets in nurseries, monitoring, sanitation)", "Use resistant/tolerant varieties", "Remove infected plants early"],
+    "next_steps": ["Check for whiteflies on leaf undersides", "Remove severely infected plants and consult local experts on vector control"]
+  },
+  "mosaic_virus": {
+    "name": "Tomato mosaic virus (viral)",
+    "explanation": "A highly stable virus spread mechanically through tools, hands and infected seed/debris; there is no cure.",
+    "symptoms": ["Light and dark green mottling (mosaic)", "Leaf distortion or fern-like leaves", "Reduced fruit quality"],
+    "prevention": ["Use certified clean seed", "Disinfect tools and wash hands", "Remove infected plants and debris", "Resistant varieties"],
+    "next_steps": ["Remove infected plants without brushing against healthy ones", "Confirm with local plant-clinic testing if possible"]
+  }
+}

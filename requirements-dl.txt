@@ -1,0 +1,3 @@
+# Optional: plant disease detection (CPU-only TensorFlow, large download)
+-r requirements.txt
+tensorflow-cpu>=2.16

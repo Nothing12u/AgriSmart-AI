@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "status": "Transparent rules engine. Thresholds are cited below; fertilizer grades are standard commercial grades. Needs review by a local agronomist before field use.",
+  "sources": [
+    {
+      "id": "tnau_rating",
+      "title": "Rating Chart for Soil Test Data (Agritech Portal, Tamil Nadu Agricultural University)",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_soil_rating.html",
+      "used_for": "Low/Medium/High limits for available N, P, K (kg/ha) and acidic/normal pH limits"
+    }
+  ],
+  "rating_profile": {
+    "name": "TNAU soil test rating chart",
+    "note": "Other states and laboratories use different limits and methods (for example a different available-N limit). Use the limits printed on your own Soil Health Card or lab report when they differ.",
+    "available_n_kg_ha": {"low_below": 240, "high_above": 480, "method_note": "Alkaline permanganate method"},
+    "available_p_kg_ha": {"low_below": 11, "high_above": 22},
+    "available_k_kg_ha": {"low_below": 110, "high_above": 280},
+    "ph": {"acidic_below": 6.0, "alkaline_above": 8.5}
+  },
+  "nitrogen_fixing_crops": ["chickpea", "gram", "kidneybeans", "pigeonpeas", "arhar/tur", "mothbeans", "moth", "mungbean", "moong(green gram)", "blackgram", "urad", "lentil", "masoor", "soyabean", "groundnut", "cowpea(lobia)", "horse-gram", "khesari"],
+  "chloride_sensitive_crops": ["tobacco", "potato", "grapes", "orange", "citrus"],
+  "fertilizers": [
+    {"name": "Urea", "grade": "46-0-0", "N": 46, "P2O5": 0, "K2O": 0, "supplies": ["N"], "notes": "Highest N content; surface-applied urea can lose N as ammonia, so incorporate or apply when rain/irrigation follows."},
+    {"name": "Ammonium sulphate", "grade": "21-0-0 (+24% S)", "N": 21, "P2O5": 0, "K2O": 0, "supplies": ["N", "S"], "notes": "Lower N per kg than urea but supplies sulphur; acidifying, so useful on alkaline soils and less suited to already acidic soils."},
+    {"name": "Diammonium phosphate (DAP)", "grade": "18-46-0", "N": 18, "P2O5": 46, "K2O": 0, "supplies": ["N", "P"], "notes": "Common basal source of P with some N; count its N when planning later N top-dressing."},
+    {"name": "Single super phosphate (SSP)", "grade": "0-16-0 (+11% S, Ca)", "N": 0, "P2O5": 16, "K2O": 0, "supplies": ["P", "S"], "notes": "Lower P content but also supplies sulphur and calcium; useful where S is limiting (e.g. oilseeds, pulses)."},
+    {"name": "Muriate of potash (MOP)", "grade": "0-0-60", "N": 0, "P2O5": 0, "K2O": 60, "supplies": ["K"], "notes": "Most common K source; contains chloride, which some crops tolerate poorly."},
+    {"name": "Sulphate of potash (SOP)", "grade": "0-0-50 (+18% S)", "N": 0, "P2O5": 0, "K2O": 50, "supplies": ["K", "S"], "notes": "Chloride-free K source, usually costlier; preferred for chloride-sensitive crops."},
+    {"name": "NPK complex 10-26-26", "grade": "10-26-26", "N": 10, "P2O5": 26, "K2O": 26, "supplies": ["N", "P", "K"], "notes": "Convenient when P and K are both low; N usually still needs separate top-dressing."},
+    {"name": "NPK complex 12-32-16", "grade": "12-32-16", "N": 12, "P2O5": 32, "K2O": 16, "supplies": ["N", "P", "K"], "notes": "P-rich complex fertilizer for soils where P is the main constraint."},
+    {"name": "NPK complex 19-19-19", "grade": "19-19-19", "N": 19, "P2O5": 19, "K2O": 19, "supplies": ["N", "P", "K"], "notes": "Balanced water-soluble grade, usually used in fertigation or foliar programmes."},
+    {"name": "Farmyard manure / compost", "grade": "variable", "N": null, "P2O5": null, "K2O": null, "supplies": ["organic matter", "N", "P", "K"], "notes": "Nutrient content varies widely; improves organic matter, water holding and nutrient retention."}
+  ],
+  "soil_type_notes": {
+    "sandy": "Low nutrient and water holding capacity: nitrogen is easily leached, so splitting N into several smaller applications is generally advised; add organic matter.",
+    "loam": "Generally balanced retention and drainage; standard split-application practice applies.",
+    "clay": "Holds nutrients well but can waterlog; avoid heavy N before saturating rain because of denitrification and runoff losses; drainage matters."
+  },
+  "ph_notes": {
+    "acidic": "Acidic soil (pH below the acid limit) can reduce availability of P and some other nutrients and increase aluminium/manganese toxicity risk. Liming is commonly used; the amount must come from a lab lime-requirement test.",
+    "normal": "pH is within the normal range used by the rating chart.",
+    "alkaline": "Alkaline soil can reduce availability of P, zinc and iron, and may indicate sodic conditions. Gypsum or other amendments depend on lab tests (EC, ESP); acidifying N sources and organic matter are often suggested."
+  }
+}
